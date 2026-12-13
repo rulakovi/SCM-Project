@@ -1,11 +1,11 @@
 # Student Study Hub
 
-**Project topic:** Student Study Hub (same topic for every team)  
-**Team members:** [Student A] and [Student B]  
-**Repository URL:** [add GitHub link]
+**Project topic:** Student Study Hub 
+**Team members:** Ren Ulakovic and Ren Ulakovic 2 
+**Repository URL:** https://github.com/rulakovi/SCM-Project
 
 ## Purpose
-This small website is a practice artifact for collaborative Git and GitHub workflows. Visual sophistication is not graded.
+Student Study Hub is a simple website created to provide students with useful study information and resources. The project was developed as part of a collaborative assignment, with an emphasis on practicing Git, GitHub, and version control.
 
 ## Pages
 - `index.html` - main overview
@@ -16,12 +16,9 @@ This small website is a practice artifact for collaborative Git and GitHub workf
 ## How to view
 Open `index.html` in a browser. No packages, build, database, or server are required.
 
-## Initial repository setup
-Student A: Create an EMPTY GitHub repository (do not initialize with a README, .gitignore, or license), clone it locally, copy all six starter files into that local clone, commit, push, then invite Student B. Ensure the hidden `.gitignore` file is included. Student B: Clone the same team repository to a separate local computer.
+## Development
+Both team members worked in separate local copies of the repository. Changes were organized using feature branches and submitted through pull requests. Pull requests were reviewed by the other team member before being merged into the main branch.
 
-Configure Git author name/email and confirm the email is linked to your GitHub account (or use your GitHub noreply email). For authenticated HTTPS pushes, use Git Credential Manager or a supported token-based sign-in rather than a GitHub account password.
-
-If your repository or GitHub Project board is private, grant the instructor access separately to both. The instructor's GitHub username will be provided in class.
 
 ## Working agreement
 - Both students work locally in separate clones.
@@ -32,8 +29,19 @@ If your repository or GitHub Project board is private, grant the instructor acce
 - Do any `git revert` demonstration on a separate branch, and merge through a reviewed PR.
 
 ## Release
-**Version:** [add tag when released]  
-**Summary:** [describe finished changes]
+**Version:** 1.0 
+**Summary:** Version 1.0 represents the completed Student Study Hub project.
+
+**The release includes:**
+
+- The main homepage and website content.
+- An About page with additional project information.
+- A Contact page with contact information and resources.
+- Shared CSS styling across the webpage.
+- Updated project documentation.
+- Reviewed changes and fixes completed through GitHub pull requests.
 
 ## Sources (if applicable)
-Add URLs for any facts/images/content drawn from other sources. Do not include copyrighted materials without permission.
+Sources used:
+[Khan Academy](https://khanacademy.org)
+[Crash Course](https://thecrashcourse.com)
